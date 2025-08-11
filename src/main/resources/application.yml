@@ -1,0 +1,22 @@
+server:
+  port: 9900
+
+minio:
+  endpoint: http://127.0.0.1:9000 # MinIO 服务地址
+  accessKey: minioadmin           # MinIO 账号
+  secretKey: minioadmin           # MinIO 密码
+  bucketName: videos
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 500MB
+      max-request-size: 500MB
+logging:
+  level:
+    root: info
+    com.example: debug
+file:
+  upload-dir: D:\minio\data\videos     # 上传目录
+  page-size: 10             # 每次查询显示数量
+  sort-order: asc           # asc=时间最早的在上面，desc=最新的在上面
